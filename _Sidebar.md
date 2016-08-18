@@ -6,15 +6,14 @@
 [[Photos|Photos]]  
   
 [[Page Information|Page-Information]]  
-[[* Articles|Article]]  
-[[* Articles - Special|Article:-Special]]  
-[[* Caves|Caves]]  
-[[* Cavers|Cavers]]  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Articles|Article]]  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Articles - Special|Article:-Special]]  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Caves|Caves]]  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Cavers|Cavers]]  
   
-[[Site modification - Advanced|Site-modification:-Advanced]]
-  
+[[Site modification|Site-modification:-Advanced]]  
 Plugins  
-[[Subsites|Subsites]]
+[[&nbsp;&nbsp;&nbsp;&nbsp;Subsites|Subsites]]
   
 Tools  
-[[* Metareplacer|Metareplacer]]
+[[&nbsp;&nbsp;&nbsp;&nbsp;Metareplacer|Metareplacer]]
