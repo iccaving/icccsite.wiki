@@ -13,5 +13,8 @@
   
 [[Site modification - Advanced|Site-modification:-Advanced]]
   
+Plugins  
+[[Subsites|Subsites]]
+  
 Tools  
 [[* Metareplacer|Metareplacer]]
