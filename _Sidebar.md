@@ -14,6 +14,7 @@
 [[Site modification|Site-modification:-Advanced]]  
 Plugins  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Subsites|Subsites]]
-  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Metainserter|Metainserter]]
+
 Tools  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Metareplacer|Metareplacer]]
