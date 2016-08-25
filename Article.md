@@ -68,7 +68,7 @@ Again, thats just a list of plain links so format it nicely:
 
     ###Cave Name: {{ DATE=2016-01-01; CAVE=Jingling Pot; }}
 
-#####Inline Photos
+#####Inline Photos<a id="inline"></a>
 
 There is a plugin active to allow easy inline posting of images. Similar to the way links work in standard markdown:
 
