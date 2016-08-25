@@ -16,7 +16,7 @@ Plugins
 [[&nbsp;&nbsp;&nbsp;&nbsp;Subsites|Subsites]]  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Metainserter|Metainserter]]  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Photoarchive|Photoarchive]]  
-
+[[&nbsp;&nbsp;&nbsp;&nbsp;Acyear|Acyear]]  
 
 Tools  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Metareplacer|Metareplacer]]
