@@ -31,3 +31,7 @@ If `Mainimg` is defined in the metadata then this is assumed to be file name of 
     <div class='mainimg'><a href='{archiveloc}'><img src='{archiveloc}/{mainimg}'></a></div>
 
 These are added to the dictionary `data` in metadata to be consumed by the [[metainserter|metainserter]] plugin.
+
+##Other
+
+The `Thumbr` and `Thumbl` metadata are used on the index page to get the little thumbnails on the article entry. They should be file names in the photoarchive. The markup for this is just constructed directly in the index template using the thumb file names and `archiveloc`. If `Photoarchive` is ommitted then `thumbr` and `thumbl` can be set to any image url.
