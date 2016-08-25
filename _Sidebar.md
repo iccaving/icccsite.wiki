@@ -17,6 +17,7 @@ Plugins
 [[&nbsp;&nbsp;&nbsp;&nbsp;Metainserter|Metainserter]]  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Photoarchive|Photoarchive]]  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Acyear|Acyear]]  
+[[&nbsp;&nbsp;&nbsp;&nbsp;Oldurl|Oldurl]]  
 
 Tools  
 [[&nbsp;&nbsp;&nbsp;&nbsp;Metareplacer|Metareplacer]]
