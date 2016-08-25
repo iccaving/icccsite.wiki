@@ -6,7 +6,7 @@ If `ROOTLOC` is defined in Pelican settings then this is used as the base of the
 
     url = {ROOTLOC}
 
-If `Photoarchive` is left blank then a url is constructed from the `type`, `location` and 'date' metadata items.
+If `Photoarchive` is left blank then a url is constructed from the `type`, `location` and `date` metadata items.
 
     url = {ROOTLOC}/rcc/caving/photo_archive/{type}s/{date YYY-MM-DD} - {location}/
 
