@@ -16,6 +16,8 @@ The key points are:
 
 Write the report! Check the wiki for information on how to fill out the metadata and use tags on the page.
 
+##Git it!
+
 Save your .md file. Track the file in git:
 
     git add path/to/file
@@ -29,7 +31,9 @@ Finally push your changes:
 
     git push
 
-And that can be it. Contact whoever is in charge of the site to let them know to update it. 
+And that can be it. Contact whoever is in charge of the site to let them know to update it. Or you can build it yourself.
+
+##Local testing
 
 If you want to see it yourself (good to check for formatting errors) then you can run the test script:
 
