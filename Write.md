@@ -31,7 +31,7 @@ Finally push your changes:
 
     git push
 
-And that can be it. Contact whoever is in charge of the site to let them know to update it. Or you can build it yourself.
+And that can be it. Contact whoever is in charge of the site to let them know to update it. Or you can [[build it yourself|Build:-Linux]]  
 
 ##Local testing
 
