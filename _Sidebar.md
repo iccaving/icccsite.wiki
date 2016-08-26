@@ -3,6 +3,7 @@
 [[Write|Write]]  
 [[Write - Windows specific|Write:-Windows-Addendum]]  
 [[Build - Linux|Build:-Linux]]  
+[[Build - Windows|Build:-Windows]]  
 [[Photos|Photos]]  
   
 [[Page Information|Page-Information]]  
