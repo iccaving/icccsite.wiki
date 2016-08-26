@@ -4,4 +4,4 @@ You can then edit them using [MarkdownPad](https://markdownpad.com/download.html
 
 Once you're happy with your trip report, you can commit your change - go to Github, and it should have '1 uncommitted change' in the top bar. Click there, enter a description of your commit, click commit to master, then click sync in the top right.
 
-Next you might want to build the site.
+Next you might want to [[build the site|Build:-Windows]].
