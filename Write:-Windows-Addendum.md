@@ -4,4 +4,4 @@ You can then edit them using [MarkdownPad](https://markdownpad.com/download.html
 
 Once you're happy with your trip report, you can commit your change - go to Github, and it should have '1 uncommitted change' in the top bar. Click there, enter a description of your commit, click commit to master, then click sync in the top right.
 
-Building and synchronising the website on Windows is not as straightforwards - if you are capable of doing it, then you're unlikely to be reading this section. The advice for linux below applies.
+Next you might want to build the site.
