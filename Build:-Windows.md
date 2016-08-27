@@ -2,18 +2,22 @@ If you want to be able to build and deploy the site yourself look here, otherwis
 
 ##Installing Pelican
 ###Installing python
-First make sure you have python 3. Python 2 will not work, it doesn't do unicode easily so I can't be bothered with it. If using the GUI installer, select custom install and ensure that 'add to path' is checked. Otherwise you will need to add the Python directory to your path manually.
+First get [Python 3](https://www.python.org/downloads/). Python 2 will not work, it doesn't do unicode easily so I can't be bothered with it. 
+
+When using the GUI installer, select custom install and ensure that 'add to path' is checked. Otherwise you will need to add the Python directory to [your path manually](https://docs.python.org/3/using/windows.html#excursus-setting-environment-variables). 
+
+Adding Python to our path means we can use python and its modules in command prompt without typing out the whole path the Python install directory. It is important that you only have Python3 on your path.
 
 ###Virtualenv - recommended
-Ensure you have virtualenv installed using pip (in the cmd terminal).
+Open a cmd terminal (press windows key, type cmd). Ensure you have virtualenv installed using pip by typing the following into the cmd terminal:
 
     pip install virtualenv
 
-Navigate to the repo (cmd line or explorer) and run (double click) the install script
+Then press enter. Once it's done navigate to the repo (either using the cmd prompt or just in windows explorer) and run the install script (by double clicking in windows explorer or by typing its name and pressing enter in cmd prompt):
 
     win_install.bat
 
-This will create a virtual env folder .env in the root of the repo (it won't be tracked). All of the required python packages will be installed here. Then to build the site (and incorporate any changes) you can run the build script:
+This will create a virtual env folder .env in the root of the repo (it won't be tracked in git). All of the required python packages will be installed here. Then to build the site (and incorporate any changes) you can run the build script (type or click as with the install script):
 
     win_build.bat
 
