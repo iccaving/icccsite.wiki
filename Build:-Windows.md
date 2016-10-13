@@ -21,7 +21,11 @@ This will create a virtual env folder .env in the root of the repo (it won't be 
 
     win_build.bat
 
-To push the site to the union server (and therefore make it live) you will need at least sftp access (can be requested via a sysadmin form). I don't know of a good way to automatically do this on windows so use an ftp client of some sort. Maybe ask before doing this though.
+To push the site to the union server (and therefore make it live) you will need sftp access (can be requested via a sysadmin form). Then you run or double click:
+
+    win_deploy.bat
+
+And the contents of the output folder will be uploaded to the server. When it finishes any changes should be visible on the website!
 
 Thats it!
 
