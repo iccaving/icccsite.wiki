@@ -17,7 +17,24 @@ Then press enter. Once it's done navigate to the repo (either using the cmd prom
 
     win_install.bat
 
-This will create a virtual env folder .env in the root of the repo (it won't be tracked in git). All of the required python packages will be installed here. Then to build the site (and incorporate any changes) you can run the build script (type or click as with the install script):
+This will create a virtual env folder .env in the root of the repo (it won't be tracked in git). All of the required python packages will be installed here. 
+
+Make your changes to the site (Adding reports etc.) and then you're ready to build the site. This takes all of the markdown and metadata and compiles it to the html that we'll put on the server. It's a good idea to test the changes you've made first so use (type or click as with the install script)::
+
+    win_testbuild.bat
+
+Then you can (in the terminal) change to the output directory and use a simple python server to serve the site.
+
+    cd output
+    python -m http.server
+
+Then open your browser and navigate to:
+
+    localhost:8000
+
+You should see the website. Photo/videos won't show up but but other changes should. Check that yor change has made it in and that it looks alright.
+
+Then you need to build the site (and incorporate any changes) for real. This is different because we need to use a slightly different url format to serve from the union server than we do when serving locally. Run the build script.
 
     win_build.bat
 
@@ -29,7 +46,7 @@ And the contents of the output folder will be uploaded to the server. When it fi
 
 Thats it!
 
-###Without virtualenv:
+###Without virtualenv (not recommended):
 
 Install Python as above. Pelican is a python based static site generator. Install it:
 
