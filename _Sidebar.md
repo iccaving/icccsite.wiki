@@ -1,5 +1,6 @@
 [[Home|]]  
 [[Basic Set Up|Basic-set-up]]  
+[[Write - On Github|Write:-On-Github]]
 [[Write - Linux|Write]]  
 [[Write - Windows|Write:-Windows-Addendum]]  
 [[Build - Linux|Build:-Linux]]  
