@@ -3,6 +3,7 @@
 [[Write - On Github|Write:-On-Github]]  
 [[Write - Linux|Write]]  
 [[Write - Windows|Write:-Windows-Addendum]]  
+[[Build - Union Server|Build:-Server]]  
 [[Build - Linux|Build:-Linux]]  
 [[Build - Windows|Build:-Windows]]  
 [[Photos|Photos]]  
