@@ -1,6 +1,6 @@
 If you have SSH access to the union server then you don't need a local copy of the repo to build and deploy the website.
 
-Log in with whatever you're preferred ssh client is. Then navigate to the repo in the caving folder:
+Log in with whatever your preferred ssh client is. Then navigate to the repo in the caving folder:
 
     cd /home/users/website/rcc/caving/source
 
