@@ -2,21 +2,15 @@ Checks for the existence of the `Photoarchive` metadata and transforms it accord
 
 ##Transform
 
-If `ROOTLOC` is defined in Pelican settings then this is used as the base of the photoarchive url. It is used to 'modify' the root. If it's not defined then just assume it to be blank.
+If `PHOTO_LOCATION` is defined in Pelican settings then this is used as the base of the photoarchive url. It is used to 'modify' the root. If it's not defined then just assume it to be blank.
 
-    url = {ROOTLOC}
+    url = {PHOTO_LOCATION}
 
 If `Photoarchive` is left blank then a url is constructed from the `type`, `location` and `date` metadata items.
 
-    url = {ROOTLOC}/rcc/caving/photo_archive/{type}s/{date YYY-MM-DD} - {location}/
+    url = {PHOTO_LOCATION}/rcc/caving/photo_archive/{type}s/{date YYY-MM-DD} - {location}/
 
-If `Photoarchive` is defined and begins with a '/' it is assumed that you want to begin from the root and so ROOTLOC is included.
-
-    url = {ROOTLOC}/{Photoarchive}/
-
-If `Photoarchive is defined and begins with anything other than a '/' it is assumed that you want the url to be relative to the article so ROOTLOC is omitted.
-
-    url = {Photoarchive}/
+If `Photoarchive` is defined then we just use whatever was written.
 
 After tranformation this is stored in the article metadata as `archiveloc`.
 
