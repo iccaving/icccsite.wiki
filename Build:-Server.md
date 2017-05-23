@@ -4,7 +4,12 @@ Log in with whatever your preferred ssh client is. Then navigate to the repo in 
 
     cd /home/users/website/rcc/caving/source
 
-To build the site (and incorporate any changes) you can run the build script:
+To build the site (and incorporate any changes) checkout the master branch and pull the latest changes:
+
+    git checkout master
+    git pull
+
+Then you can run the build script:
 
     ./union_build
 
