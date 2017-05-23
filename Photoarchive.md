@@ -1,6 +1,6 @@
 Checks for the existence of the `Photoarchive` metadata and transforms it according to some rules. Then adds useful photo based links to metadata.
 
-##Transform
+## Transform
 
 If `PHOTO_LOCATION` is defined in Pelican settings then this is used as the base of the photoarchive url. It is used to 'modify' the root. If it's not defined then just assume it to be blank.
 
@@ -14,7 +14,7 @@ If `Photoarchive` is defined then we just use whatever was written.
 
 After tranformation this is stored in the article metadata as `archiveloc`.
 
-##Make useful links
+## Make useful links
 
 The archive location is used to construct the markup for the link to the photo archive that appears on most trip reports.
 
@@ -26,6 +26,6 @@ If `Mainimg` is defined in the metadata then this is assumed to be file name of 
 
 These are added to the dictionary `data` in metadata to be consumed by the [[metainserter|metainserter]] plugin.
 
-##Other
+## Other
 
 The `Thumbr` and `Thumbl` metadata are used on the index page to get the little thumbnails on the article entry. They should be file names in the photoarchive. The markup for this is just constructed directly in the index template using the thumb file names and `archiveloc`. If `Photoarchive` is ommitted then `thumbr` and `thumbl` can be set to any image url.
