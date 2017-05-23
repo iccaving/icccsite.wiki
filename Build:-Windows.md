@@ -1,14 +1,14 @@
 If you want to be able to build and deploy the site yourself look here, otherwise ignore.
 
-##Installing Pelican
-###Installing python
+## Installing Pelican
+### Installing python
 First get [Python 3](https://www.python.org/downloads/). Python 2 will not work, it doesn't do unicode easily so I can't be bothered with it. 
 
 When using the GUI installer, select custom install and ensure that 'add to path' is checked. Otherwise you will need to add the Python directory to [your path manually](https://docs.python.org/3/using/windows.html#excursus-setting-environment-variables). 
 
 Adding Python to our path means we can use python and its modules in command prompt without typing out the whole path the Python install directory. It is important that you only have Python3 on your path.
 
-###Virtualenv - recommended
+### Virtualenv - recommended
 Open a cmd terminal (press windows key, type cmd). Ensure you have virtualenv installed using pip by typing the following into the cmd terminal:
 
     pip install virtualenv
@@ -46,7 +46,7 @@ And the contents of the output folder will be uploaded to the server. When it fi
 
 Thats it!
 
-###Without virtualenv (not recommended):
+### Without virtualenv (not recommended):
 
 Install Python as above. Pelican is a python based static site generator. Install it:
 
