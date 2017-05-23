@@ -1,8 +1,8 @@
 If you want to be able to build and deploy the site yourself look here, otherwise ignore.
-##Installing Pelican
+## Installing Pelican
 First make sure you have python 3. Python 2 will not work, it doesn't do unicode easily so I can't be bothered with it. 
 
-###Virtualenv - recommended
+### Virtualenv - recommended
 Ensure you have virtualenv installed (via pip or apt-get). Navigate to the repo and run the install script
 
     ./install
@@ -23,7 +23,7 @@ If you only have sftp access then copying the files over in some sftp client wil
 
 Thats it!
 
-###Without virtualenv:
+### Without virtualenv:
 
 Pelican is a python based static site generator. Install it:
 
